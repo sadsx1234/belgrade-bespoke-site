@@ -1,8 +1,8 @@
 # Belgrade Bespoke Logistics: правила работы в репозитории
 
-Сайт https://belgrade-bespoke-site.vercel.app (EN): транспорт к EXPO 2027 Belgrade — VIP-трансферы, долгосрочная аренда, логистика для делегаций.
+Сайт https://www.belgradetransport.com (EN; технический адрес belgrade-bespoke-site.vercel.app): транспорт к EXPO 2027 Belgrade — VIP-трансферы, долгосрочная аренда, логистика для делегаций.
 Статический HTML, публикация через Vercel из ветки `main` (каждый push в `main` сразу попадает на сайт).
-Своего домена пока нет (решение владельца).
+Собственного автопарка нет (машины на сайте — классы, не «наш парк»), работа по всей Сербии, цены по запросу. Email: info@belgradetransport.com.
 
 ## Жёсткие правила
 1. НИКОГДА не пушить в `main` и не делать merge. Только ветки `agent/task-XXXX-<тема>` и Pull request. Merge нажимает владелец.

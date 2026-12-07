@@ -2,7 +2,7 @@ import re, json, html, sys, time, urllib.request, urllib.error
 from urllib.parse import urljoin, urlparse
 from collections import Counter, defaultdict
 
-BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://belgrade-bespoke-site.vercel.app").rstrip("/")
+BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://www.belgradetransport.com").rstrip("/")
 HOST = urlparse(BASE).netloc
 BARE = HOST[4:] if HOST.startswith("www.") else HOST
 UA = "Mozilla/5.0 (compatible; site-audit)"
