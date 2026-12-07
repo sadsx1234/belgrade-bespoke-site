@@ -1,0 +1,7 @@
+# Не публиковать служебные файлы агентов и рабочую папку на сайте
+.claude
+.github
+CLAUDE.md
+README.md
+ops
+tools
