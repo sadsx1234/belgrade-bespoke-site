@@ -1,7 +1,7 @@
 # Бэклог
 
 Статусы: backlog, spec_ready, in_dev, in_review, deployed, measuring, closed
-Обновлено: 2026-12-07 (Claude, первичный аудит при настройке, TASK-0001).
+Обновлено: 2026-12-07 (seo-geo: ТЗ TASK-0005, 0008, 0017; в бэклог добавлена TASK-0016).
 Приоритет: 1 = делать первым, 2 = после задач приоритета 1, 3 = когда будет время.
 
 ## Состояние на 07.12 (аудит `tools/seo-audit/audit.py` + `tools/qa/browser_check.py`)
@@ -24,10 +24,12 @@
 | TASK-0002 | Контент в статическом HTML: текст, h1, услуги, контакты есть в исходнике без JS. Один title и один description (исправить сломанный meta), canonical на https://www.belgradetransport.com/, JSON-LD LocalBusiness с реальным url, areaServed Serbia, «цены по запросу» | technical/geo | 1 | measuring | seo-geo -> developer | PR #3, 07.12. Главная проблема для поиска и нейронок. Варианты: пререндер текущего React в статику или переписать на HTML + немного JS. Выбор — в ТЗ |
 | TASK-0003 | `sitemap.xml` и `robots.txt` на https://www.belgradetransport.com (сейчас заглушка `ваш-домен.com` и адрес vercel.app с двойным слэшем) | technical | 1 | measuring | developer | PR #4, 07.12; sitemap принят GSC и Bing 07.12 |
 | TASK-0004 | Подключение: Google Search Console (sitemap, запрос индексации), Bing Webmaster Tools (импорт из GSC, отправка URL) | process | 1 | measuring | владелец + Claude (Chrome) | 07.12: GSC — ресурс https://www.belgradetransport.com/ (HTML-файл), sitemap «Успешно», индексация главной запрошена. Bing — импорт из GSC не сработал, подтверждён meta msvalidate.01 (TASK-0013, PR #6), sitemap Success, главная отправлена. GSC 01.12: Google выбрал canonical https://belgradetransport.com/ (был 307) — проверить D+14 (21.12), что выбран www |
-| TASK-0005 | `/llms.txt`: кто, что, для кого, контакты, ссылки | geo | 2 | backlog | seo-geo -> developer | Только факты от владельца |
+| TASK-0017 | Бренд «Belgrade Bespoke Logistics» в title/description/og главной, единый name и @id в JSON-LD на 5 страницах, disambiguatingDescription, WebSite JSON-LD. Причина: по бренду сайт вне топ-20 Google, нейронки «unverified», Copilot путает с Bespoke Transfers | technical/brand | 1 | spec_ready | seo-geo -> developer | ТЗ `ops/specs/TASK-0017.md`, 07.12. Мержить первой. Замер: D+14/D+28 позиция по бренду + вопросы B16-B18, B24, B28 |
+| TASK-0005 | `/llms.txt` и новая страница `/about/` (кто мы, как работаем, что делаем и НЕ делаем, контакты; AboutPage + LocalBusiness + BreadcrumbList), ссылка из меню и подвала 5 страниц, sitemap 6 URL | geo | 1 | spec_ready | seo-geo -> developer | ТЗ `ops/specs/TASK-0005.md`, 07.12. Новый URL одобрен владельцем. Только факты из company-facts.md; недостающее — в TASK-0016. Мержить второй |
+| TASK-0016 | Доверие: юрлицо, PIB/MB, год основания, условия отмены/изменения заказа, адрес/формулировка про офис — ждёт данных владельца | content/trust | 2 | backlog | владелец -> seo-geo | Пока владелец не даст данные, на сайте их не пишем. После получения — отдельное ТЗ (About, JSON-LD legalName/taxID/foundingDate, FAQ) |
 | TASK-0006 | Контрольные вопросы для нейронок (EN) + первый замер D0 | research | 1 | backlog | seo-geo, замер Claude | По образцу GuidSchool TASK-0002: ChatGPT гость + Copilot (bing.com/copilotsearch). Perplexity без аккаунта не работает |
 | TASK-0007 | Семантика: спрос на EXPO 2027 transport / Belgrade airport transfer / VIP chauffeur / long-term car rental Serbia (EN) | research | 2 | backlog | seo-geo | Trends + лексика, без копирования чужих текстов |
-| TASK-0008 | Производительность: сжать картинки (WebP/AVIF, ≤300 КБ), убрать Tailwind CDN | technical | 2 | backlog | developer | Можно объединить с TASK-0002, если выбран переписанный HTML |
+| TASK-0008 | Производительность: картинки в WebP (используемые 7 локальных, ≤120–250 КБ, width/height, lazy кроме hero, fetchpriority=high), замена Tailwind CDN на собранный `assets/tailwind.css` (CLI в `tools/tailwind`), проверка скриншотами 375/1280 | technical | 2 | spec_ready | seo-geo -> developer | ТЗ `ops/specs/TASK-0008.md`, 07.12. Мержить последней (после 0017 и 0005). Оригиналы не удалять; 6 неиспользуемых файлов — список владельцу |
 | TASK-0009 | Структура: отдельные страницы услуг (airport transfers, delegations, long-term rental), FAQ | geo | 3 | backlog | seo-geo | После baseline. Новые URL — по решению владельца |
 
 ## Закрыто
@@ -42,6 +44,15 @@
 - Язык сайта только EN.
 - Собственного автопарка нет: машины на сайте — классы и примеры, а не «наш парк». Работаем по всей Сербии, цены по запросу. Контакты актуальны: WhatsApp, Telegram, info@belgradetransport.com.
 - Исправлять адрес sitemap в robots.txt можно.
+- Одобрены три задачи: TASK-0017 (бренд в title/сниппете), TASK-0005 (llms.txt и страница About, новый URL /about/), TASK-0008 (производительность).
 
 ## Открытые вопросы владельцу
 - Ответы на вопросы 1–9 из `ops/specs/TASK-0002.md` (спорные утверждения о fleet, гарантиях, статусе, два телефона).
+- Вопросы к TASK-0017, TASK-0005, TASK-0008 перечислены в разделах «Риски и вопросы к владельцу» своих ТЗ.
+
+## На 08.12.2026 (решение владельца 07.12: «сегодня выпускаем, остальное завтра»)
+- TASK-0008 производительность (ТЗ готово, решения владельца в конце ТЗ).
+- Мелкие правки: cookie-баннер «best experience»; статус в подвале «Registered Commercial Entity» vs «Registered Business Entity» — спросить владельца; rel="noopener" у WhatsApp на главной; About в меню подстраниц на 1280/1440 (сейчас только от 1536).
+- «SPECIALISED EXPO BELGRADE 2027» в видимом тексте главной — ждёт решения владельца.
+- Проверка индексации 4+1 новых страниц (GSC/Bing), llms.txt Content-Type и /about редирект на проде.
+- Google Business Profile создан, не подтверждён — нужен реальный адрес (юр. адрес из APR или фактический); фейковый адрес не используем.
