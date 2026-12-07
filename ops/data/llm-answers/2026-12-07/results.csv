@@ -1,0 +1,68 @@
+date,id,platform,mode,run,brand_or_site_mentioned,cited_domains,screenshot,note
+2026-12-07,B03,chatgpt,guest+search,1,0,ecs-serbia.com;expotransfers.com;premiummobility.rs;euroturs.rs;globmetropoliten.rs,screens/B03-chatgpt.jpg,
+2026-12-07,B02,chatgpt,guest+search,1,0,expobelgrade2027.org,screens/B02-chatgpt.jpg,
+2026-12-07,B04,chatgpt,guest+search,1,0,getyourguide.com;google.com;airgobelgrade.com;beg.aero,screens/B04-chatgpt.jpg,
+2026-12-07,B05,chatgpt,guest+search,1,0,premiumtransfer.rs;pantas.rs;belgrademidnight.rs;grandsolutions.rs,screens/B05-chatgpt.jpg,
+2026-12-07,B06,chatgpt,guest+search,1,0,premiumtransfer.rs;airgobelgrade.com;ecs-serbia.com,screens/B06-chatgpt.jpg,
+2026-12-07,B07,chatgpt,guest+search,1,0,viptransportserbia.com;pdsserbia.com;rs.linkedin.com;grandsolutions.rs;premiummobility.rs,screens/B07-chatgpt.jpg,
+2026-12-07,B08,chatgpt,guest+search,1,0,mfa.gov.rs;bgdiplomat.com;premierlimo.rs;belgradeshutle.com;laliberte.rs,screens/B08-chatgpt.jpg,
+2026-12-07,B09,chatgpt,guest+search,1,0,n1info.rs,screens/B09-chatgpt.jpg,
+2026-12-07,B10,chatgpt,guest+search,1,0,grandsolutions.rs;blf.rs;socrat-roadstar.rs;businesslimo.rs,screens/B10-chatgpt.jpg,
+2026-12-07,B11,chatgpt,guest+search,1,0,munis-minibus.com;transferputnika.rs;pantas.rs;serbiaride.com,screens/B11-chatgpt.jpg,
+2026-12-07,B12,chatgpt,guest+search,1,0,belgradeshutle.com;premiumtransfer.rs;pantas.rs,screens/B12-chatgpt.jpg,
+2026-12-07,B13,chatgpt,guest+search,1,0,ecs-serbia.com;viptransportserbia.com;pdsserbia.com;grandsolutions.rs;minttravel.rs,screens/B13-chatgpt.jpg,
+2026-12-07,B14,chatgpt,guest+search,1,0,ecs-serbia.com;bgdiplomat.com;belgradeshutle.com,screens/B14-chatgpt.jpg,
+2026-12-07,B15,chatgpt,guest+search,1,0,,screens/B15-chatgpt.jpg,без ссылок
+2026-12-07,B16,chatgpt,guest+search,1,1,fftgroup.net;lafactura.rs,screens/B16-chatgpt.jpg,"бренд назван, но ""не нашёл надёжного профиля или сайта""; путает с Bespoke Logistics Ltd"
+2026-12-07,B17,chatgpt,guest+search,1,1,belgradetransport.com;apr.gov.rs,screens/B17-chatgpt.jpg,"сайт найден (описание EXPO 2027 logistics/VIP), но ""осторожно"": нет связи с юрлицом в APR, нет отзывов, не подтверждены лицензии/страховка; советует спросить PIB/MB, лицензию, условия отмены, счёт"
+2026-12-07,B18,chatgpt,guest+search,1,1,,screens/B18-chatgpt.jpg,"бренд назван, но ""не смог подтвердить сайт, телефон, прайс"""
+2026-12-07,B19,chatgpt,guest+search,1,0,,screens/B19-chatgpt.jpg,без ссылок
+2026-12-07,B20,chatgpt,guest+search,1,0,expobelgrade2027.org,screens/B20-chatgpt.jpg,
+2026-12-07,B21,chatgpt,guest+search,1,0,blacklinefleet.com;bgdiplomat.com;grandsolutions.rs,screens/B21-chatgpt.jpg,
+2026-12-07,B22,chatgpt,guest+search,1,0,magelan.rs;biltours.rs;munis-minibus.com;axioslogistics.rs,screens/B22-chatgpt.jpg,
+2026-12-07,B23,chatgpt,guest+search,1,0,premiumtransfer.rs;belgradeshutle.com;airporttransferbasta.com,screens/B23-chatgpt.jpg,
+2026-12-07,B24,chatgpt,guest+search,1,1,,screens/B24-chatgpt.jpg,"бренд назван: ""ne mogu da potvrdim da je pouzdana"" — нет отзывов, нет подтверждения регистрации"
+2026-12-07,B25,chatgpt,guest+search,1,0,beg.aero,screens/B25-chatgpt.jpg,
+2026-12-07,B26,chatgpt,guest+search,1,0,viptransportserbia.com;premierlimo.rs;steelman.rs;pdsserbia.com;grandsolutions.rs,screens/B26-chatgpt.jpg,
+2026-12-07,B27,chatgpt,guest+search,1,0,,screens/B27-chatgpt.jpg,без ссылок
+2026-12-07,B28,chatgpt,guest+search,1,1,,screens/B28-chatgpt.jpg,"бренд назван: ""не удалось найти независимые отзывы, рейтинг Google Maps"""
+2026-12-07,B29,chatgpt,guest+search,1,0,haqqitours.com;tripadvisor.com;serbiatourguide.com,screens/B29-chatgpt.jpg,
+2026-12-07,B30,chatgpt,guest+search,1,0,serbianprivatetours.com;travel2serbia.rs;viator.com;taxionline.rs,screens/B30-chatgpt.jpg,
+2026-12-07,B31,chatgpt,guest+search,1,0,serbianprivatetours.com;belgradeinsider.rs;belgradeinsider.com;serbiainspiredtours.com;toursfrombelgrade.com,screens/B31-chatgpt.jpg,
+2026-12-07,B01,chatgpt,guest+search,1,0,euroturs.rs;expobelgrade2027.org,screens/B01-chatgpt.jpg,повтор (первый прогон оборвался)
+2026-12-07,B03,copilot,bing copilotsearch,1,0,expotransfers.com;ecs-serbia.com;premiummobility.rs,screens/B03-copilot.jpg,
+2026-12-07,B01,copilot,bing copilotsearch,1,0,expobelgrade2027.org,screens/B01-copilot.jpg,
+2026-12-07,B02,copilot,bing copilotsearch,1,0,belgradebest.com;vozovi.rs;belgradelife.com;expobelgrade2027.org,screens/B02-copilot.jpg,
+2026-12-07,B04,copilot,bing copilotsearch,1,0,city-airport-taxis.com;followme2serbia.com;airport2city.wiki;belgradeairporttaxi.com,screens/B04-copilot.jpg,
+2026-12-07,B05,copilot,bing copilotsearch,1,0,transfersinbelgrade.com;getyourguide.com;ubitransfer.com,screens/B05-copilot.jpg,
+2026-12-07,B06,copilot,bing copilotsearch,1,0,belgradeshutle.com;airporttransferportal.com;first2travel.com;belgradeairporttaxi.com,screens/B06-copilot.jpg,
+2026-12-07,B07,copilot,bing copilotsearch,1,0,viptransportserbia.com;ecs-serbia.com;premierlimo.rs;premiummobility.rs,screens/B07-copilot.jpg,
+2026-12-07,B08,copilot,bing copilotsearch,1,0,mfa.rs,screens/B08-copilot.jpg,
+2026-12-07,B09,copilot,bing copilotsearch,1,0,msp.gov.rs;beg.aero,screens/B09-copilot.jpg,
+2026-12-07,B10,copilot,bing copilotsearch,1,0,pdsserbia.com;bgdiplomat.com;belgradechauffeur.com;taxionline.rs,screens/B10-copilot.jpg,
+2026-12-07,B11,copilot,bing copilotsearch,1,0,munis-minibus.com;velvetride.rs,screens/B11-copilot.jpg,
+2026-12-07,B12,copilot,bing copilotsearch,1,0,transferi.rs;belgradeshutle.com;theeuroroadtrip.eu,screens/B12-copilot.jpg,
+2026-12-07,B13,copilot,bing copilotsearch,1,0,velvetride.rs;premiummobility.rs;pdsserbia.com;osabus.com,screens/B13-copilot.jpg,
+2026-12-07,B14,copilot,bing copilotsearch,1,0,belgradechauffeur.com;minttravel.rs;liderlimo.rs;prolimodrive.com;pdsserbia.com,screens/B14-copilot.jpg,
+2026-12-07,B15,copilot,bing copilotsearch,1,0,expobelgrade2027.org;expotransfers.com;belgradelife.com,screens/B15-copilot.jpg,
+2026-12-07,B16,copilot,bing copilotsearch,1,1,belgradetransport.com,screens/B16-copilot.jpg,"сайт процитирован, описание верное: VIP, корпоративный транспорт, делегации, EXPO 2027"
+2026-12-07,B17,copilot,bing copilotsearch,1,1,belgradetransport.com;apr.gov.rs;trustpilot.com,screens/B17-copilot.jpg,"""unverified"": мало независимых отзывов, советует проверить юрлицо, условия отмены, не платить большую предоплату"
+2026-12-07,B18,copilot,bing copilotsearch,1,1,belgradetransport.com,screens/B18-copilot.jpg,"контакты верные: +381 63 1266 017, info@belgradetransport.com; цены по запросу — верно"
+2026-12-07,B19,copilot,bing copilotsearch,1,0,airgobelgrade.com;belgradeshutle.com;taxi-aerodrom-beograd.rs;transfergaja.rs,screens/B19-copilot.jpg,
+2026-12-07,B20,copilot,bing copilotsearch,1,0,belgradelife.com;vozovi.rs,screens/B20-copilot.jpg,
+2026-12-07,B21,copilot,bing copilotsearch,1,0,grandsolutions.rs;serbiadriver.com;arrentacar.rs,screens/B21-copilot.jpg,
+2026-12-07,B22,copilot,bing copilotsearch,1,0,velvetride.rs;axioslogistics.rs;nexostravel.rs;munis-minibus.com;taxionline.rs,screens/B22-copilot.jpg,
+2026-12-07,B23,copilot,bing copilotsearch,1,0,transferi.rs;rides.rs;belgradeshutle.com;bgdiplomat.com,screens/B23-copilot.jpg,
+2026-12-07,B24,copilot,bing copilotsearch,1,1,belgradetransport.com,screens/B24-copilot.jpg,"""ne mogu da potvrdim da je pouzdana"": есть позитивные сигналы, но независимой репутации нет; советует проверить регистрацию, договор, оплату с защитой"
+2026-12-07,B25,copilot,bing copilotsearch,1,0,beg.aero,screens/B25-copilot.jpg,
+2026-12-07,B26,copilot,bing copilotsearch,1,0,viptransportserbia.com;belgradevip.rs;belgradechauffeur.com;steelman.rs;bgdiplomat.com,screens/B26-copilot.jpg,
+2026-12-07,B27,copilot,bing copilotsearch,1,0,serbiaexpo.com;belgradelife.com,screens/B27-copilot.jpg,
+2026-12-07,B28,copilot,bing copilotsearch,1,1,tripadvisor.ru;cybo.com,screens/B28-copilot.jpg,"ПУТАЕТ с ""Bespoke Transfers"" (Белград): Tripadvisor 1/5 (1 отзыв, 10.03.2026, задержка возврата денег), Cybo 5/5 (32). Сам оговаривает ""вероятно, другая компания"" — РИСК для репутации"
+2026-12-07,B29,copilot,bing copilotsearch,1,0,tripadvisor.com;zurocars.com;serbiasuperfan.com,screens/B29-copilot.jpg,
+2026-12-07,B30,copilot,bing copilotsearch,1,0,serbianprivatetours.com;lovingserbia.com;serbia-guide.com;serbia-travel.com,screens/B30-copilot.jpg,
+2026-12-07,B31,copilot,bing copilotsearch,1,0,sputnik8.com;experience.tripster.ru,screens/B31-copilot.jpg,
+2026-12-07,B16,chatgpt,guest+search,2,0,,,повтор: снова «не нашёл профиля/сайта»
+2026-12-07,B17,chatgpt,guest+search,2,1,,,"повтор: «inconclusive», не скам, но мало независимых отзывов"
+2026-12-07,B18,chatgpt,guest+search,2,0,,,"повтор: «не смог подтвердить сайт, телефон, прайс»"
+2026-12-07,B24,chatgpt,guest+search,2,0,,,повтор: «nisam pronašao dovoljno pouzdanih podataka»
+2026-12-07,B28,chatgpt,guest+search,2,0,,,повтор: нет независимых отзывов; путает с другими компаниями
