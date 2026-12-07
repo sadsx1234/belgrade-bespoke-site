@@ -20,8 +20,8 @@
 
 | ID | Задача | Тип | Приоритет | Статус | Владелец | Примечание |
 |---|---|---|---|---|---|---|
-| TASK-0011 | СРОЧНО: email в кнопках `info@belgradtransport.com` → `info@belgradetransport.com` (3 места) | bugfix | 0 | spec_ready | developer | Заявки по email теряются. Контакты подтверждены владельцем 07.12 |
-| TASK-0002 | Контент в статическом HTML: текст, h1, услуги, контакты есть в исходнике без JS. Один title и один description (исправить сломанный meta), canonical на https://www.belgradetransport.com/, JSON-LD LocalBusiness с реальным url, areaServed Serbia, «цены по запросу» | technical/geo | 1 | backlog | seo-geo -> developer | Главная проблема для поиска и нейронок. Варианты: пререндер текущего React в статику или переписать на HTML + немного JS. Выбор — в ТЗ |
+| TASK-0012 | Тексты: смягчить/подтвердить спорные утверждения (fleet, гарантии, «Commercial Partner», leader, 24/7, юр.статус), опечатки, карточка Phone → tel:, Viber-ссылка | content | 1 | backlog | владелец -> seo-geo -> developer | Таблица в ops/specs/TASK-0002.md |
+| TASK-0002 | Контент в статическом HTML: текст, h1, услуги, контакты есть в исходнике без JS. Один title и один description (исправить сломанный meta), canonical на https://www.belgradetransport.com/, JSON-LD LocalBusiness с реальным url, areaServed Serbia, «цены по запросу» | technical/geo | 1 | in_dev | seo-geo -> developer | Главная проблема для поиска и нейронок. Варианты: пререндер текущего React в статику или переписать на HTML + немного JS. Выбор — в ТЗ |
 | TASK-0003 | `sitemap.xml` и `robots.txt` на https://www.belgradetransport.com (сейчас заглушка `ваш-домен.com` и адрес vercel.app с двойным слэшем) | technical | 1 | backlog | developer | robots.txt: разрешение владельца получено 07.12 (только адрес sitemap) |
 | TASK-0004 | Подключение: Google Search Console (sitemap, запрос индексации), Bing Webmaster Tools (импорт из GSC, отправка URL) | process | 1 | backlog | владелец + Claude (Chrome) | После TASK-0002/0003 |
 | TASK-0005 | `/llms.txt`: кто, что, для кого, контакты, ссылки | geo | 2 | backlog | seo-geo -> developer | Только факты от владельца |
@@ -33,6 +33,7 @@
 ## Закрыто
 | ID | Задача | Итог |
 |---|---|---|
+| TASK-0011 | Email в кнопках исправлен (belgradtransport → belgradetransport) | PR #1, 07.12; 308 на www включён 07.12 |
 | TASK-0001 | Настройка процесса: агенты (manager, seo-geo, developer, tester, analyst), `ops/`, `tools/qa`, `tools/seo-audit`, скиллы geo-* и webapp-testing, `.vercelignore` | PR TASK-0001 |
 
 ## Решения владельца (2026-12-07)
@@ -43,4 +44,4 @@
 - Исправлять адрес sitemap в robots.txt можно.
 
 ## Открытые вопросы владельцу
-- Перевести belgradetransport.com → www с 307 на 308 (постоянный) в Vercel? Делается за 1 минуту, как на GuidSchool.
+- Ответы на вопросы 1–9 из `ops/specs/TASK-0002.md` (спорные утверждения о fleet, гарантиях, статусе, два телефона).
