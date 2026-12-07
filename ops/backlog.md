@@ -21,13 +21,13 @@
 | ID | Задача | Тип | Приоритет | Статус | Владелец | Примечание |
 |---|---|---|---|---|---|---|
 | TASK-0012 | Тексты: смягчить/подтвердить спорные утверждения (fleet, гарантии, «Commercial Partner», leader, 24/7, юр.статус), опечатки, карточка Phone → tel:, Viber-ссылка | content | 1 | backlog | владелец -> seo-geo -> developer | Таблица в ops/specs/TASK-0002.md |
-| TASK-0002 | Контент в статическом HTML: текст, h1, услуги, контакты есть в исходнике без JS. Один title и один description (исправить сломанный meta), canonical на https://www.belgradetransport.com/, JSON-LD LocalBusiness с реальным url, areaServed Serbia, «цены по запросу» | technical/geo | 1 | in_dev | seo-geo -> developer | Главная проблема для поиска и нейронок. Варианты: пререндер текущего React в статику или переписать на HTML + немного JS. Выбор — в ТЗ |
-| TASK-0003 | `sitemap.xml` и `robots.txt` на https://www.belgradetransport.com (сейчас заглушка `ваш-домен.com` и адрес vercel.app с двойным слэшем) | technical | 1 | backlog | developer | robots.txt: разрешение владельца получено 07.12 (только адрес sitemap) |
+| TASK-0002 | Контент в статическом HTML: текст, h1, услуги, контакты есть в исходнике без JS. Один title и один description (исправить сломанный meta), canonical на https://www.belgradetransport.com/, JSON-LD LocalBusiness с реальным url, areaServed Serbia, «цены по запросу» | technical/geo | 1 | measuring | seo-geo -> developer | PR #3, 07.12. Главная проблема для поиска и нейронок. Варианты: пререндер текущего React в статику или переписать на HTML + немного JS. Выбор — в ТЗ |
+| TASK-0003 | `sitemap.xml` и `robots.txt` на https://www.belgradetransport.com (сейчас заглушка `ваш-домен.com` и адрес vercel.app с двойным слэшем) | technical | 1 | in_dev | developer | robots.txt: разрешение владельца получено 07.12 (только адрес sitemap) |
 | TASK-0004 | Подключение: Google Search Console (sitemap, запрос индексации), Bing Webmaster Tools (импорт из GSC, отправка URL) | process | 1 | backlog | владелец + Claude (Chrome) | После TASK-0002/0003 |
 | TASK-0005 | `/llms.txt`: кто, что, для кого, контакты, ссылки | geo | 2 | backlog | seo-geo -> developer | Только факты от владельца |
 | TASK-0006 | Контрольные вопросы для нейронок (EN) + первый замер D0 | research | 1 | backlog | seo-geo, замер Claude | По образцу GuidSchool TASK-0002: ChatGPT гость + Copilot (bing.com/copilotsearch). Perplexity без аккаунта не работает |
 | TASK-0007 | Семантика: спрос на EXPO 2027 transport / Belgrade airport transfer / VIP chauffeur / long-term car rental Serbia (EN) | research | 2 | backlog | seo-geo | Trends + лексика, без копирования чужих текстов |
-| TASK-0008 | Производительность: сжать картинки (WebP/AVIF, ≤300 КБ), убрать Babel standalone и Tailwind CDN | technical | 2 | backlog | developer | Можно объединить с TASK-0002, если выбран переписанный HTML |
+| TASK-0008 | Производительность: сжать картинки (WebP/AVIF, ≤300 КБ), убрать Tailwind CDN | technical | 2 | backlog | developer | Можно объединить с TASK-0002, если выбран переписанный HTML |
 | TASK-0009 | Структура: отдельные страницы услуг (airport transfers, delegations, long-term rental), FAQ | geo | 3 | backlog | seo-geo | После baseline. Новые URL — по решению владельца |
 
 ## Закрыто
