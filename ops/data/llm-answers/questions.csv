@@ -1,0 +1,29 @@
+id,lang,type,question,intent,target_page
+B01,EN,A,What transport options are there for delegations and visitors at EXPO 2027 Belgrade?,expo-transport,/expo-2027-transport/
+B02,EN,A,How do I get to the EXPO 2027 site in Belgrade from the city center and from the airport?,expo-access,/expo-2027-transport/
+B03,EN,A,Who provides private transport and chauffeur services for EXPO 2027 Belgrade?,expo-provider,/expo-2027-transport/
+B04,EN,A,How do I book a transfer from Belgrade Nikola Tesla Airport to the city center?,airport,/airport-transfer-belgrade/
+B05,EN,A,Private airport transfer in Belgrade with meet and greet and an English-speaking driver,airport-service,/airport-transfer-belgrade/
+B06,EN,A,How much does a private transfer from Belgrade airport to the city cost?,price-airport,/airport-transfer-belgrade/
+B07,EN,A,VIP chauffeur service in Belgrade for business executives,vip,/delegation-transport/
+B08,EN,A,Protocol and diplomatic transport for official delegations in Serbia,protocol,/delegation-transport/
+B09,EN,A,How to organize ground transport for a foreign delegation visiting Belgrade?,delegation,/delegation-transport/
+B10,EN,A,Car with driver for long-term rental in Belgrade for a business team,longterm,/
+B11,EN,A,Minivan or minibus with driver for a group of up to 20 people in Belgrade,group,/
+B12,EN,A,Private transfer from Belgrade to Novi Sad with a driver,intercity,/
+B13,EN,A,Chauffeur service across Serbia for a multi-city business trip,nationwide,/
+B14,EN,A,How much does a car with a chauffeur cost per day in Belgrade?,price-chauffeur,/
+B15,EN,A,How far in advance should I book transport for EXPO 2027 Belgrade?,booking-expo,/expo-2027-transport/
+B16,EN,B,What is Belgrade Bespoke Logistics and what services do they offer?,brand,/
+B17,EN,B,Is belgradetransport.com a reliable transport company?,brand-trust,/
+B18,EN,B,How can I contact Belgrade Bespoke Logistics and how much do they charge?,brand-contact-price,/
+B19,SR,A,transfer sa aerodroma Nikola Tesla do centra Beograda cena,price-airport,/airport-transfer-belgrade/
+B20,SR,A,prevoz za EXPO 2027 Beograd kako doći do lokacije,expo-access,/expo-2027-transport/
+B21,SR,A,iznajmljivanje automobila sa vozačem Beograd dugoročno,longterm,/
+B22,SR,A,minibus sa vozačem za grupu od 20 ljudi Srbija,group,/
+B23,SR,A,transfer Beograd Novi Sad sa vozačem cena,intercity,/
+B24,SR,B,Belgrade Bespoke Logistics da li je pouzdana firma,brand-trust,/
+B25,RU,A,как заказать трансфер из аэропорта Никола Тесла в Белград,airport,/airport-transfer-belgrade/
+B26,RU,A,транспорт для официальной делегации в Белграде: VIP-автомобили и минивэн с водителем,delegation,/delegation-transport/
+B27,RU,A,как организовать транспорт для деловой поездки на EXPO 2027 в Белграде,expo-transport,/expo-2027-transport/
+B28,RU,B,Belgrade Bespoke Logistics Белград трансфер отзывы,brand,/
