@@ -27,7 +27,6 @@
 | TASK-0017 | Бренд «Belgrade Bespoke Logistics» в title/description/og главной, единый name и @id в JSON-LD на 5 страницах, disambiguatingDescription, WebSite JSON-LD. Причина: по бренду сайт вне топ-20 Google, нейронки «unverified», Copilot путает с Bespoke Transfers | technical/brand | 1 | spec_ready | seo-geo -> developer | ТЗ `ops/specs/TASK-0017.md`, 07.12. Мержить первой. Замер: D+14/D+28 позиция по бренду + вопросы B16-B18, B24, B28 |
 | TASK-0005 | `/llms.txt` и новая страница `/about/` (кто мы, как работаем, что делаем и НЕ делаем, контакты; AboutPage + LocalBusiness + BreadcrumbList), ссылка из меню и подвала 5 страниц, sitemap 6 URL | geo | 1 | spec_ready | seo-geo -> developer | ТЗ `ops/specs/TASK-0005.md`, 07.12. Новый URL одобрен владельцем. Только факты из company-facts.md; недостающее — в TASK-0016. Мержить второй |
 | TASK-0016 | Доверие: юрлицо, PIB/MB, год основания, условия отмены/изменения заказа, адрес/формулировка про офис — ждёт данных владельца | content/trust | 2 | backlog | владелец -> seo-geo | Пока владелец не даст данные, на сайте их не пишем. После получения — отдельное ТЗ (About, JSON-LD legalName/taxID/foundingDate, FAQ) |
-| TASK-0006 | Контрольные вопросы для нейронок (EN) + первый замер D0 | research | 1 | backlog | seo-geo, замер Claude | По образцу GuidSchool TASK-0002: ChatGPT гость + Copilot (bing.com/copilotsearch). Perplexity без аккаунта не работает |
 | TASK-0007 | Семантика: спрос на EXPO 2027 transport / Belgrade airport transfer / VIP chauffeur / long-term car rental Serbia (EN) | research | 2 | backlog | seo-geo | Trends + лексика, без копирования чужих текстов |
 | TASK-0008 | Производительность: картинки в WebP (используемые 7 локальных, ≤120–250 КБ, width/height, lazy кроме hero, fetchpriority=high), замена Tailwind CDN на собранный `assets/tailwind.css` (CLI в `tools/tailwind`), проверка скриншотами 375/1280 | technical | 2 | spec_ready | seo-geo -> developer | ТЗ `ops/specs/TASK-0008.md`, 07.12. Мержить последней (после 0017 и 0005). Оригиналы не удалять; 6 неиспользуемых файлов — список владельцу |
 | TASK-0009 | Структура: отдельные страницы услуг (airport transfers, delegations, long-term rental), FAQ | geo | 3 | backlog | seo-geo | После baseline. Новые URL — по решению владельца |
@@ -35,6 +34,7 @@
 ## Закрыто
 | ID | Задача | Итог |
 |---|---|---|
+| TASK-0006 | Контрольные вопросы для нейронок (31) + первый замер D0 | 07.12: ChatGPT + Copilot, 62 ответа и скриншота, `ops/data/llm-answers/2026-12-07/`, отчёт `ops/reports/llm-baseline-2026-12-07.md`. Небрендовые 0/26 на обеих; Copilot цитирует сайт по бренду 4/5; риск путаницы с Bespoke Transfers. Повтор D+28 ≈ 04.01.2027 |
 | TASK-0011 | Email в кнопках исправлен (belgradtransport → belgradetransport) | PR #1, 07.12; 308 на www включён 07.12 |
 | TASK-0001 | Настройка процесса: агенты (manager, seo-geo, developer, tester, analyst), `ops/`, `tools/qa`, `tools/seo-audit`, скиллы geo-* и webapp-testing, `.vercelignore` | PR TASK-0001 |
 
