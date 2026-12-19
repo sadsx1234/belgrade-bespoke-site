@@ -1,0 +1,34 @@
+{
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about/index.html",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/expo-2027-transport/index.html",
+      "destination": "/expo-2027-transport/",
+      "permanent": true
+    },
+    {
+      "source": "/airport-transfer-belgrade/index.html",
+      "destination": "/airport-transfer-belgrade/",
+      "permanent": true
+    },
+    {
+      "source": "/delegation-transport/index.html",
+      "destination": "/delegation-transport/",
+      "permanent": true
+    },
+    {
+      "source": "/day-trips-from-belgrade/index.html",
+      "destination": "/day-trips-from-belgrade/",
+      "permanent": true
+    }
+  ]
+}
