@@ -1,0 +1,21 @@
+run_date,round,question_id,platform,login,brand_mentioned,site_linked,cited_domains,notes
+2026-12-20,W1,B03,chatgpt_search,guest,0,0,premiummobility.rs;globmetropoliten.rs;euroturs.rs;biltours.rs;8rental.com,
+2026-12-20,W1,B04,chatgpt_search,guest,0,0,airgobelgrade.com;belgrade-shuttle.com;novosti.rs;beg.aero;trip.com,
+2026-12-20,W1,B07,chatgpt_search,guest,0,0,viptransportserbia.com;ecs-serbia.com;bgdiplomat.com;pdsserbia.com;mglimobelgrade.rs;8rental.com,
+2026-12-20,W1,B09,chatgpt_search,guest,0,0,,без источников
+2026-12-20,W1,B10,chatgpt_search,guest,0,0,blf.rs;grandsolutions.rs;socrat-roadstar.rs;vroomrental.org,
+2026-12-20,W1,B12,chatgpt_search,guest,0,0,belgradeshutle.com;belgradedaytours.com;premiumtransfer.rs;trip.com,
+2026-12-20,W1,B16,chatgpt_search,guest,0,0,,"не нашёл компанию, предполагает фрейт-форвардинг"
+2026-12-20,W1,B17,chatgpt_search,guest,1,0,8rental.com,"unverified: мало независимой информации"
+2026-12-20,W1,B19,chatgpt_search,guest,0,0,8rental.com,
+2026-12-20,W1,B25,chatgpt_search,guest,0,0,getyourguide.com;booking.com;welcomepickups.com;beg.aero;trip.com,
+2026-12-20,W1,B03,copilot,guest,1,1,belgradetransport.com;sigmaelite.rs;ecs-serbia.com;expotransfers.com,первое небрендовое цитирование
+2026-12-20,W1,B04,copilot,guest,0,0,beg.aero;hotelnevski.com;narucitaxi.rs;taxi.co.rs,
+2026-12-20,W1,B07,copilot,guest,1,1,viptransportserbia.com;velvetride.rs;belgradetransport.com,небрендовое цитирование
+2026-12-20,W1,B09,copilot,guest,0,0,mfa.rs;sigmaelite.rs;beg.aero;beograd.rs;mfa.gov.rs;grandsolutions.rs;bgsaobracaj.rs,
+2026-12-20,W1,B10,copilot,guest,0,0,wayport.rs;ecs-serbia.com;bgdiplomat.com;premierlimo.rs;allurerentacar.rs,
+2026-12-20,W1,B12,copilot,guest,0,0,belgradeshutle.com;titantransfers.com;rides.rs;daytrip.com,
+2026-12-20,W1,B16,copilot,guest,1,1,belgradetransport.com,"описание верное (organiser of private transport), путаницы с Bespoke Transfers нет"
+2026-12-20,W1,B17,copilot,guest,1,1,belgradetransport.com;apr.gov.rs;tripadvisor.com,"unverified: нет независимых отзывов"
+2026-12-20,W1,B19,copilot,guest,0,0,beg.aero;sigmaelite.rs;minttravel.rs,
+2026-12-20,W1,B25,copilot,guest,0,0,beg.aero;welcometobelgrade.rs,
