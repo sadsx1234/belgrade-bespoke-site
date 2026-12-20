@@ -9,6 +9,13 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-VM4N3HE53J');
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href]');
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        var m = /^tel:/i.test(h) ? 'phone' : /wa\.me|whatsapp/i.test(h) ? 'whatsapp' : /^viber:/i.test(h) ? 'viber' : /t\.me\//i.test(h) ? 'telegram' : /^mailto:/i.test(h) ? 'email' : null;
+        if (m) gtag('event', 'contact_click', { method: m, link_location: location.pathname });
+      }, true);
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Day Trips from Belgrade | Guided Tours by Private Car</title>
