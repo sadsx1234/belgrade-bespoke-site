@@ -28,6 +28,7 @@
 | TASK-0018 | Счётчик GA4 (G-VM4N3HE53J, ресурс belgradetransport.com в аккаунте GA владельца, создан 12.12) на 6 страницах. Причина: посещаемость сайта не видна нигде, кроме Search Console | analytics | 1 | measuring | developer -> tester | ветка agent/task-0018-ga4, 12.12. Замер: через 48 ч после merge в GA4 «В реальном времени» есть визиты |
 | TASK-0005 | `/llms.txt` и новая страница `/about/` (кто мы, как работаем, что делаем и НЕ делаем, контакты; AboutPage + LocalBusiness + BreadcrumbList), ссылка из меню и подвала 5 страниц, sitemap 6 URL | geo | 1 | measuring | seo-geo -> developer | PR #10. ТЗ `ops/specs/TASK-0005.md`, 07.12. Новый URL одобрен владельцем. Только факты из company-facts.md; недостающее — в TASK-0016. Мержить второй |
 | TASK-0019 | Дубль главной: Google выбрал canonical /index.html вместо / (GSC «копия, канонические не совпадают»). Редирект 308 /index.html → / (vercel.json), затем «Проверить исправление» в GSC | technical | 1 | in_review | developer | ТЗ `ops/specs/TASK-0019.md`, `vercel.json` (6 редиректов 308). Найдено 19.12, отчёт `ops/reports/search-visibility-2026-12-19.md` |
+| TASK-0020 | Блок реальных отзывов на главной и /expo-2027-transport/ + ссылки на Google/Tripadvisor (без Review-разметки) | content/trust | 1 | spec_ready (ждёт отзывов владельца) | владелец -> developer | ТЗ `ops/specs/TASK-0020.md`, 20.12. Причина: нейронки и клиенты — «unverified» |
 | TASK-0016 | Доверие: юрлицо, PIB/MB, год основания, условия отмены/изменения заказа, адрес/формулировка про офис — ждёт данных владельца | content/trust | 2 | backlog | владелец -> seo-geo | Пока владелец не даст данные, на сайте их не пишем. После получения — отдельное ТЗ (About, JSON-LD legalName/taxID/foundingDate, FAQ) |
 | TASK-0007 | Семантика: спрос на EXPO 2027 transport / Belgrade airport transfer / VIP chauffeur / long-term car rental Serbia (EN) | research | 2 | backlog | seo-geo | Trends + лексика, без копирования чужих текстов |
 | TASK-0008 | Производительность: картинки в WebP (используемые 7 локальных, ≤120–250 КБ, width/height, lazy кроме hero, fetchpriority=high), замена Tailwind CDN на собранный `assets/tailwind.css` (CLI в `tools/tailwind`), проверка скриншотами 375/1280 | technical | 2 | spec_ready | seo-geo -> developer | ТЗ `ops/specs/TASK-0008.md`, 07.12. Мержить последней (после 0017 и 0005). Оригиналы не удалять; 6 неиспользуемых файлов — список владельцу |
@@ -47,6 +48,9 @@
 - Собственного автопарка нет: машины на сайте — классы и примеры, а не «наш парк». Работаем по всей Сербии, цены по запросу. Контакты актуальны: WhatsApp, Telegram, info@belgradetransport.com.
 - Исправлять адрес sitemap в robots.txt можно.
 - Одобрены три задачи: TASK-0017 (бренд в title/сниппете), TASK-0005 (llms.txt и страница About, новый URL /about/), TASK-0008 (производительность).
+
+## Регулярно
+- Каждое воскресенье (с 20.12, решение владельца): короткая панель нейронок, 10 вопросов × ChatGPT + Copilot → `ops/data/llm-answers/ГГГГ-ММ-ДД/`. Полный замер (31 вопрос) раз в месяц, следующий ~04.01.
 
 ## Открытые вопросы владельцу
 - Ответы на вопросы 1–9 из `ops/specs/TASK-0002.md` (спорные утверждения о fleet, гарантиях, статусе, два телефона).
