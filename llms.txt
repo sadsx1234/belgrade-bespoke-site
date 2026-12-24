@@ -13,7 +13,7 @@ Key facts:
 - Airport pick-ups: we track the flight and wait if it is delayed.
 - Contracts and invoices for companies and individuals; VAT invoice available.
 - Quote: within 1 hour of the request.
-- Payment: by card or invoice, confirmed when booking.
+- Payment: under a contract, with an invoice, for companies and individuals; VAT invoice available.
 - Prices: on request. Free consultation.
 - Vehicles: we arrange vehicle classes; vehicle photos on the site are class examples.
 
