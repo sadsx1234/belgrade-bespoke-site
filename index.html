@@ -19,11 +19,11 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Belgrade Bespoke Logistics | EXPO 2027 VIP Transport</title>
-    <meta name="description" content="Belgrade Bespoke Logistics: VIP transfers, chauffeur service and long-term rental for EXPO 2027 Belgrade and across Serbia. Prices on request.">
+    <meta name="description" content="Group and delegation transport for EXPO 2027 Belgrade and across Serbia: cars, minivans and coaches for 1 to 50 passengers. Quote within 1 hour.">
     <link rel="canonical" href="https://www.belgradetransport.com/">
     <meta name="msvalidate.01" content="FAB31A012236CBF9F8159673830A5B47">
     <meta property="og:title" content="Belgrade Bespoke Logistics | EXPO 2027 VIP Transport">
-    <meta property="og:description" content="Belgrade Bespoke Logistics: VIP transfers, chauffeur service and long-term rental for EXPO 2027 Belgrade and across Serbia. Prices on request.">
+    <meta property="og:description" content="Group and delegation transport for EXPO 2027 Belgrade and across Serbia: cars, minivans and coaches for 1 to 50 passengers. Quote within 1 hour.">
     <meta property="og:image" content="https://www.belgradetransport.com/VW_T6_Multivan_Generation_Six_2.0_TDI.JPG">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.belgradetransport.com/">
@@ -37,7 +37,7 @@
       "name": "Belgrade Bespoke Logistics",
       "alternateName": "belgradetransport.com",
       "url": "https://www.belgradetransport.com/",
-      "description": "Belgrade Bespoke Logistics: VIP transfers, chauffeur service and long-term rental for EXPO 2027 Belgrade and across Serbia. Prices on request.",
+      "description": "Group and delegation transport for EXPO 2027 Belgrade and across Serbia: cars, minivans and coaches for 1 to 50 passengers. Quote within 1 hour.",
       "disambiguatingDescription": "Private transport organiser for EXPO 2027 Belgrade and across Serbia: airport transfers, chauffeur service, delegation transport, guided day tours and long-term vehicle rental with a driver. Registered Business Entity in Serbia. Website: belgradetransport.com.",
       "email": "info@belgradetransport.com",
       "telephone": "+381631266017",
@@ -449,6 +449,54 @@
           </div>
         </div>
       </section>
+      <!-- TASK-0023: quote request (facts from the owner, 24.12.2026) -->
+      <section class="py-16 bg-white border-t border-slate-100" id="quote">
+        <div class="container mx-auto px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-6xl mx-auto">
+            <div>
+              <h2 class="text-3xl font-extrabold text-slate-900 mb-4">Request a quote: reply within 1 hour</h2>
+              <p class="text-slate-600 text-lg leading-relaxed mb-6">Send the trip details and we reply with terms, often within minutes and no later than 1 hour.</p>
+              <h3 class="text-xl font-bold text-slate-900 mb-3">How we work</h3>
+              <ul class="list-disc pl-6 space-y-2 text-slate-600 text-lg leading-relaxed">
+                <li>Groups of 1 to 50 passengers: cars, minivans, minibuses and coaches up to 50 seats from partner carriers.</li>
+                <li>Drivers speak English and Serbian.</li>
+                <li>Airport pick-ups: we track the flight and wait if it is delayed.</li>
+                <li>Contract and invoice for companies and individuals; VAT invoice available.</li>
+                <li>Book at least 5 days ahead.</li>
+                <li>EXPO 2027 Belgrade is our priority; we also work across Serbia.</li>
+              </ul>
+            </div>
+            <form id="quote-form" class="bg-slate-50 rounded-3xl border border-slate-100 p-6 space-y-4" novalidate>
+              <label class="block"><span class="block text-sm font-bold text-slate-700 mb-1">Name or company</span><input name="name" type="text" autocomplete="organization" class="w-full rounded-xl border border-slate-200 px-4 py-3 bg-white"></label>
+              <label class="block"><span class="block text-sm font-bold text-slate-700 mb-1">Dates</span><input name="dates" type="text" placeholder="e.g. 14-18 June 2027" class="w-full rounded-xl border border-slate-200 px-4 py-3 bg-white"></label>
+              <label class="block"><span class="block text-sm font-bold text-slate-700 mb-1">Number of passengers</span><input name="pax" type="number" min="1" max="50" class="w-full rounded-xl border border-slate-200 px-4 py-3 bg-white"></label>
+              <label class="block"><span class="block text-sm font-bold text-slate-700 mb-1">Route</span><input name="route" type="text" placeholder="e.g. Airport - hotel - EXPO site" class="w-full rounded-xl border border-slate-200 px-4 py-3 bg-white"></label>
+              <label class="block"><span class="block text-sm font-bold text-slate-700 mb-1">Luggage</span><input name="luggage" type="text" placeholder="e.g. 20 suitcases" class="w-full rounded-xl border border-slate-200 px-4 py-3 bg-white"></label>
+              <label class="block"><span class="block text-sm font-bold text-slate-700 mb-1">Flight number (optional)</span><input name="flight" type="text" class="w-full rounded-xl border border-slate-200 px-4 py-3 bg-white"></label>
+              <label class="block"><span class="block text-sm font-bold text-slate-700 mb-1">Anything else</span><textarea name="note" rows="3" class="w-full rounded-xl border border-slate-200 px-4 py-3 bg-white"></textarea></label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                <button type="button" data-send="whatsapp" class="rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-6 py-4">Send via WhatsApp</button>
+                <button type="button" data-send="email" class="rounded-2xl bg-slate-900 hover:bg-slate-700 text-white font-bold px-6 py-4">Send by e-mail</button>
+              </div>
+              <p class="text-slate-400 text-sm">The form opens WhatsApp or your e-mail app with the message ready; nothing is stored on this site.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+      <script>
+        (function () {
+          var f = document.getElementById('quote-form'); if (!f) return;
+          var L = [['name', 'Name/company'], ['dates', 'Dates'], ['pax', 'Passengers'], ['route', 'Route'], ['luggage', 'Luggage'], ['flight', 'Flight'], ['note', 'Notes']];
+          f.addEventListener('click', function (e) {
+            var b = e.target.closest && e.target.closest('[data-send]'); if (!b) return;
+            var t = 'Quote request (belgradetransport.com)\n' + L.map(function (x) { var v = (f.elements[x[0]].value || '').trim(); return v ? x[1] + ': ' + v : ''; }).filter(Boolean).join('\n');
+            var m = b.getAttribute('data-send');
+            if (typeof gtag === 'function') gtag('event', 'contact_click', { method: m, link_location: location.pathname, form: 'quote' });
+            if (m === 'whatsapp') window.open('https://wa.me/79164415755?text=' + encodeURIComponent(t), '_blank', 'noopener');
+            else location.href = 'mailto:info@belgradetransport.com?subject=' + encodeURIComponent('Quote request') + '&body=' + encodeURIComponent(t);
+          });
+        })();
+      </script>
       <section class="py-20 bg-white" id="contact">
         <div class="container mx-auto px-6">
           <div class="text-center mb-16"><h2 class="text-4xl font-black text-slate-900 mb-4 tracking-tight uppercase italic underline decoration-blue-100 underline-offset-8">Direct Communication Priority</h2><p class="text-slate-500 text-lg mb-6 italic font-medium">Connect with us for a free logistics briefing or personalized mobility proposal.</p><div class="inline-flex items-center gap-3 bg-blue-50 text-blue-600 px-6 py-2 rounded-xl font-black text-xs uppercase tracking-[0.25em] shadow-sm"><span class="inline-flex items-center justify-center">
