@@ -29,6 +29,11 @@
       "source": "/day-trips-from-belgrade/index.html",
       "destination": "/day-trips-from-belgrade/",
       "permanent": true
+    },
+    {
+      "source": "/group-transport-vehicles/index.html",
+      "destination": "/group-transport-vehicles/",
+      "permanent": true
     }
   ]
 }
